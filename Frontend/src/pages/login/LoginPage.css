@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F3EF;
+  color: #252525;
+}
+.login-container {
+  width: 100%;
+    margin: 80px auto;
+  padding: 40px;
+  box-sizing: border-box;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  border-radius: 14px;
+  max-width: 420px;
+
+}
+#error-txt {
+  min-height: 18px;
+  color: #B54747 !important;
+  font-size: 13px !important;
+}
+.login-container h1 {
+  margin: 0 0 8px;
+  color: #3F6351;
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+}
+
+#login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#login-form h2 {
+  margin: 0;
+  color: #252525;
+  font-size: 22px;
+}
+
+#login-form p {
+  margin: 0 0 8px;
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.subtitle {
+  margin-bottom: 35px;
+  color: #64736A;
+  font-size: 15px;
+  text-align: center;
+}
+#login-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3F6351;
+}
+#login-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #DCD8D1;
+  border-radius: 9px;
+  background-color: #F4F3EF;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#login-form input:focus {
+  border-color: #3F6351;
+  box-shadow: 0 0 0 3px rgba(63, 99, 81, 0.12);
+}
+#login-form button {
+  margin-top: 8px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background-color: #3F6351;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#login-form button:hover {
+  background-color: #304E3F;
+}
+
+#login-form button:focus-visible {
+  outline: 3px solid #D6E8A8;
+  outline-offset: 3px;
+}
+
+.footer-text {
+  margin-top: 25px;
+  color: #777777;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 500px) {
+  .login-container {
+    width: calc(100% - 32px);
+    margin: 40px auto;
+    padding: 28px 22px;
+  }
+}
