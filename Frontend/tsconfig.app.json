@@ -16,6 +16,9 @@
     "noEmit": true,
     "jsx": "react-jsx",
 
+    /* fixing a problem where tsx dosent read imports on my end */
+    "noUncheckedSideEffectImports": false,
+
     /* Linting */
     "noUnusedLocals": true,
     "noUnusedParameters": true,
