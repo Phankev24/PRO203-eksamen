@@ -214,11 +214,16 @@
 }
 
 .reports-home-indicator {
+  position: fixed;
+  z-index: 1;
+  bottom: 10px;
+  left: 50%;
   width: 128px;
   height: 5px;
-  margin: 12px auto 10px;
   border-radius: 8px;
   background: var(--reports-text);
+  transform: translateX(-50%);
+  pointer-events: none;
 }
 
 @keyframes reportsReveal {
