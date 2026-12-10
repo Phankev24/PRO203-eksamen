@@ -1,15 +1,14 @@
-
 .login-container {
   width: 100%;
-    margin: 0;
-     font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
   padding: 24px;
   box-sizing: border-box;
   border-radius: 14px;
   max-width: 420px;
-  background-color: #F7F5EE;
-box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
-border-radius: 14px;
+  background-color: #f7f5ee;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  border-radius: 14px;
 }
 .login-page {
   min-height: 100vh;
@@ -18,7 +17,7 @@ border-radius: 14px;
   align-items: center;
   padding: 24px;
   box-sizing: border-box;
-    background: #E8EADF;
+  background: #e8eadf;
 }
 
 /*Feilmelding ved ugyling kode*/
@@ -29,7 +28,7 @@ border-radius: 14px;
   font-weight: 500;
 }
 /*skjuler den når den er tom*/
-#error-txt:empty{
+#error-txt:empty {
   display: none;
 }
 
@@ -38,24 +37,23 @@ border-radius: 14px;
   width: 100%;
 }
 
-.login-input-icon{
+.login-input-icon {
   position: absolute;
   top: 50%;
   left: 14px;
   transform: translateY(-50%);
-  color: #626F66;
+  color: #626f66;
   pointer-events: none;
 }
-
 
 /*turnip overskrift */
 .login-container h1 {
   margin: 0px;
   padding-bottom: 18px;
   border-bottom: 1px solid #ddd9ce;
-  color: #2F6351;
+  color: #2f6351;
   font-family: "Manrope", "Segoe UI", Arial, sans-serif;
-   font-size: 23px;
+  font-size: 23px;
   font-weight: 800;
   text-align: center;
 }
@@ -69,25 +67,24 @@ border-radius: 14px;
 /*overskfiten*/
 #login-form h2 {
   margin: 0;
-  color:#283C31;
+  color: #283c31;
   font-size: 26px;
   font-family: "Manrope", "Segoe UI", Arial, sans-serif;
   font-weight: 800;
   letter-spacing: -1px;
-   line-height: 1.2;
+  line-height: 1.2;
 }
 
 #login-form p {
   margin: 0 0 8px;
-  color: #626F66;
+  color: #626f66;
   font-size: 14px;
   line-height: 1.5;
 }
 
-
 .subtitle {
   margin: 18px 0 28px;
-  color:  #626F66;
+  color: #626f66;
   font-size: 14px;
   line-height: 1.5;
   text-align: center;
@@ -95,22 +92,24 @@ border-radius: 14px;
 #login-form label {
   font-size: 14px;
   font-weight: 600;
-  color: #283C31;
+  color: #283c31;
 }
 #login-form input {
   width: 100%;
   box-sizing: border-box;
   padding: 13px 15px 13px 42px;
-  border: 1px solid #DCD8D1;
+  border: 1px solid #dcd8d1;
   border-radius: 12px;
-  background-color: #F7F5EE;
+  background-color: #f7f5ee;
   font-size: 15px;
   outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
 }
 
 #login-form input:focus {
-  border-color: #2F6351;
+  border-color: #2f6351;
   box-shadow: 0 0 0 3px rgba(47, 99, 81, 0.12);
 }
 #login-form button {
@@ -118,8 +117,8 @@ border-radius: 14px;
   padding: 14px;
   border: none;
   border-radius: 12px;
-  background-color: #2F6351;
-  color: #FFFFFF;
+  background-color: #2f6351;
+  color: #ffffff;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
@@ -127,27 +126,26 @@ border-radius: 14px;
 }
 
 #login-form button:hover {
-  background-color: #254E40;
+  background-color: #254e40;
 }
 
 #login-form button:focus-visible {
-  outline: 3px solid #D6E8A8;
+  outline: 3px solid #d6e8a8;
   outline-offset: 3px;
 }
 
 .footer-text {
   margin-top: 24px;
-  color: #626F66;
+  color: #626f66;
   font-size: 13px;
   text-align: center;
   line-height: 1.5;
 }
 
-
 /*Tilpasning av innloggingssiden for mindre skjermer*/
 @media (max-width: 500px) {
   .login-container {
     width: 100%;
-    padding: 28px 22px
+    padding: 28px 22px;
   }
 }
