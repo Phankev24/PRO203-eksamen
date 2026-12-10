@@ -10,6 +10,7 @@ type ReportsPageProps = {
 export default function ReportsPage({ onBack, onNext }: ReportsPageProps) {
   const [description, setDescription] = useState('')
   const [place, setPlace] = useState('')
+  // Henter bildet som ble valgt på forrige side.
   const [photo, setPhoto] = useState(() => {
     try {
       return sessionStorage.getItem('turnip_avvik_bilde') ?? ''
@@ -27,6 +28,7 @@ export default function ReportsPage({ onBack, onNext }: ReportsPageProps) {
   const photoUrls = useRef({ pending: '', preview: '' })
   const hasDescription = description.trim() !== ''
 
+  // Frigjør bildeadressen når brukeren forlater siden.
   useEffect(() => {
     const urls = photoUrls.current
     return () => {
@@ -53,6 +55,7 @@ export default function ReportsPage({ onBack, onNext }: ReportsPageProps) {
     input.value = ''
     setPhotoError(false)
 
+    // Sjekker at det nye bildet kan vises før det erstatter det forrige.
     const image = new Image()
     image.src = url
     try {
@@ -78,6 +81,7 @@ export default function ReportsPage({ onBack, onNext }: ReportsPageProps) {
     setDescriptionInvalid(false)
   }
 
+  // Krever en beskrivelse før brukeren går videre til kvitteringen.
   function submitReport(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (!hasDescription) {

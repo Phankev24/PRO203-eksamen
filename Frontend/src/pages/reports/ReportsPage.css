@@ -1,3 +1,4 @@
+/* Farger og skrifttyper fra de andre skjermene. */
 .reports-page {
   --reports-cream: #f7f5ee;
   --reports-white: #ffffff;
@@ -64,6 +65,7 @@
   line-height: 1.2;
 }
 
+/* Feltene i rapporten. */
 .reports-field {
   min-width: 0;
   margin: 0 0 20px;
@@ -112,6 +114,7 @@
   outline-offset: 3px;
 }
 
+/* Felles stil for knappene på rapportsiden. */
 .reports-button {
   min-height: 44px;
   padding: 8px 14px;
@@ -159,6 +162,7 @@
   gap: 12px;
 }
 
+/* Bildevisning og informasjon om rapporten. */
 .reports-photo {
   box-sizing: border-box;
   display: block;
@@ -222,6 +226,7 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* På større skjermer ligger rapporten i en smal ramme. */
 @media (min-width: 600px) {
   .reports-page {
     background: #e8eadf;
