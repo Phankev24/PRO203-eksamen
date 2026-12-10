@@ -3,32 +3,35 @@ import './App.css';
 
 import LoginPage from './pages/login/LoginPage';
 import DeviationPage from './pages/deviation/DeviationPage';
+import ReportsPage from './pages/reports/ReportsPage';
 import ReceiptPage from './pages/receipt/ReceiptPage';
 
-function App() {
-    const [isLoggedIn, setIsLoggedIn] = useState(false);
-    const [showReceipt, setShowReceipt] = useState(false);
+type Page = 'login' | 'deviation' | 'reports' | 'receipt';
 
-    if (!isLoggedIn) {
+function App() {
+    const [page, setPage] = useState<Page>('login');
+
+    if (page === 'login') {
+        return <LoginPage onLoginSuccess={() => setPage('deviation')} />;
+    }
+
+    if (page === 'reports') {
         return (
-            <LoginPage
-                onLoginSuccess={() => setIsLoggedIn(true)}
+            <ReportsPage
+                onBack={() => setPage('deviation')}
+                onNext={() => setPage('receipt')}
             />
         );
     }
 
-    if (showReceipt) {
-        return (
-            <ReceiptPage
-                onNewReport={() => setShowReceipt(false)}
-            />
-        );
+    if (page === 'receipt') {
+        return <ReceiptPage onNewReport={() => setPage('deviation')} />;
     }
 
     return (
         <DeviationPage
-            onBack={() => setIsLoggedIn(false)}
-            onNext={() => setShowReceipt(true)}
+            onBack={() => setPage('login')}
+            onNext={() => setPage('reports')}
         />
     );
 }
